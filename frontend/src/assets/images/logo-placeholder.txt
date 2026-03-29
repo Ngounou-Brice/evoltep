@@ -1,0 +1,14 @@
+<!-- Replace this file with your actual logo image -->
+<!-- 
+INSTRUCTIONS:
+1. Replace this file with your logo image (PNG, SVG, WebP, JPG)
+2. Update the LOGO_CONFIG in src/components/Navbar.jsx
+3. Set useImage: true to display your logo
+
+Recommended specifications:
+- Size: 80x80px (for retina displays)
+- Format: PNG with transparency or SVG
+- Background: Transparent or solid color
+-->
+
+<!-- This is just a placeholder - replace with your actual logo -->
